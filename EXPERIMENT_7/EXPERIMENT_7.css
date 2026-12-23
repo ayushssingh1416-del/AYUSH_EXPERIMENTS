@@ -1,105 +1,93 @@
-#container{
-    border: 2px solid #121010;
-  width: 80%;
-  margin: 0 auto;
-  background-color: #fff;
-  padding-top: 0;
-  height: 90%;
+body {
+  background-color: rgb(247, 248, 251);
 }
-#h1{
-  color: #333;
-  font-size: 24px;
+.productdetails {
+  margin: none;
+  padding: none;
+  height: box-height;
+  width: full-width;
   text-align: center;
-  /* margin-bottom: auto; */
-  background-color: #aaa4a4;
-  height: 50px;
-  line-height: 50px;
-  margin-top: 0;
 }
-.elements a, .elements2 a {
-    text-decoration: none;
+.productname {
+  margin: 0px;
+  padding: 0px;
+  height: box-height;
+  width: full-width;
+  text-align: left;
+  font-weight: bold;
 }
-.elements{
-  align-items: left;
+.productdescription {
+  padding: none;
+  height: box-height;
+  width: full-width;
+  text-align: left;
+  font-size: 10px;
+}
+.inner {
+  margin: 2px;
+  padding: auto;
+  background-color: black;
+  height: box-height;
+  width: full-width;
+  text-align: center;
+}
+
+.container {
+  margin: 3px;
   padding: 10px;
-  margin: 5px;
-  font-size: 14px;
-  text-decoration: none;
+  background-color: white;
+  border: 1px solid rgb(247, 248, 251);
+  height: box-height;
+  width: 290px;
 }
-
-  .elements2{
-    align-items: left;
-    padding: 10px;
-  text-decoration: none;
-  margin: 5px;
-
-  }
-  #span1{
-    color: #cf0b0b;
-    font-size: 24px;
-    
-  }
-  #btn1{
-    background-color: #1895de;
-    color: white;
-    padding: 10px 20px;
-    border: none;
-    border-radius: 4px;
-    cursor: pointer;
-  }
-  #btn2{
-    background-color: #1895de;
-    color: white;
-    padding: 10px 20px;
-    border: none;
-    border-radius: 4px;
-    cursor: pointer;
-  }
-  #btn3{
-    background-color:  #1895de;
-    color: white;
-    padding: 10px 20px;
-    border: none;
-    border-radius: 4px;
-    cursor: pointer;
-  }
-  #btn4{
-    background-color:  #1895de;
-    color: white;
-    padding: 10px 20px;
-    border: none;
-    border-radius: 4px;
-    cursor: pointer;
-  }
-  #btn5{
-    background-color: #4CAF50;
-    color: white;
-    padding: 10px 20px;
-    border: none;
-    border-radius: 4px;
-    cursor: pointer;
-  }
-  #btn6{
-    background-color: #4CAF50;
-    color: white;
-    padding: 10px 20px;
-    border: none;
-    border-radius: 4px;
-    cursor: pointer;
-  }
-  #btn7{
-    background-color: #4CAF50;
-    color: white;
-    padding: 10px 20px;
-    border: none;
-    border-radius: 4px;
-    cursor: pointer;
-  }
-  #btn8{
-    background-color: #4CAF50;
-    color: white;
-    padding: 10px 20px;
-    border: none;
-    border-radius: 4px;
-    cursor: pointer;
-  }
+.product {
+  margin: 0px;
+  padding: 0px;
+  background-color: white;
+  height: box-height;
+  width: full-width;
+}.discount {
+  font-size: 12px;
+  color: green;
+}
+.original-price {
+  text-align: left;
+  font-size: 12px;
+  color: rgb(111, 108, 108);
+  text-decoration: line-through;
+}.product_price {
+  text-align: left;
+}
+.purchase {
+  background-color: blue;
+  height: box-height;
+  width: full-width;
+  text-align: center;
+  color: white;
+}
+/* EXPERIMENT-7 */
+.navbar {
+  background-color: rgb(189, 190, 192);
+  height: box-height;
+  width: full-width;
+  text-align: center;
+  margin: 0px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+.menu1 {
+  background-color: rgb(170, 222, 242);
+  padding-left: 4px;
+  padding-right: 4px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  margin: 2px;
+}
+.menu2 {
+  background-color: rgb(108, 246, 133);
+  padding-left: 4px;
+  padding-right: 4px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  margin: 2px;
+}

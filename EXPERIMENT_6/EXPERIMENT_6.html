@@ -3,34 +3,36 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Shoping website</title>
+    <title>EXPERIMENT-6</title>
+    <link rel="stylesheet" href="EXPERIMENT_6.css" />
+    <style>
+      .inner {
+        color: white;
+        background-color: black;
+      }
+    </style>
   </head>
   <body>
-    <link rel="stylesheet" href="EXPERIMENT_6.css" />
-    <!-- <h1>Welcome to our Shoping website</h1> -->
-    <div class="outer">
-      <h2 id="shop-name">Shopeasy</h2>
-
-      <div id="product-container">
-        <div id="product-image">
-          <img
-            src="https://www.bing.com/th/id/OIP.bD3dT2CazF4__z4TJVz8FQHaHR?w=193&h=189&c=8&rs=1&qlt=90&o=6&dpr=1.4&pid=ImgAns&rm=2"
-            alt="T-shirt"
-          />
+    <div class="inner"><h1>ShopEasy</h1></div>
+    <center>
+      <div class="container">
+        <div class="product" >
+          <div class="productimage">
+            <img src="tshirt.png" alt="tshirt" width="100%" height="auto" />
+          </div>
+          <div class="productname">Classic Cotton Tshirt</div>
+          <div class="productdescription">
+            Soft, breathable cotton. Regular fit. Available in multiple colors.
+          </div>
+          <div class="product_price">
+            <span class="discount">₹799</span>
+            <span class="original-price">₹1,199</span>
+          </div>
+          <div class="purchase">
+            Add to Cart
+          </div>
         </div>
-
-        <h3>Classis Cotton T-Shirt</h3>
-        <p>
-          Soft, breathable cotton. Regular fit. Available in multiple colors.
-        </p>
-        <div class="price">
-        <span id="final-price">₹799</span>
-        <span id="cut">₹1,199</span><br />
-        </div>
-        <!-- <div align="center" id="add-to-cart">Add to Cart</div>
-      </div> -->
-        <button id="add-to-cart">Add to Cart</button>
       </div>
-    </div>
+    </center>
   </body>
 </html>

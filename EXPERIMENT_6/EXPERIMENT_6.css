@@ -1,74 +1,93 @@
-.outer{
-    border: 2px solid black;
-    /* width: 850px; */
-    margin:  auto;
-    padding: 15px;
-    height: 630px;
+body {
+  background-color: rgb(247, 248, 251);
 }
-#shop-name{
-text-align: center;
-background-color: #080908;
-font-size: 50px;
-color: white;
-height: 70px;
+.productdetails {
+  margin: none;
+  padding: none;
+  height: box-height;
+  width: full-width;
+  text-align: center;
 }
- #cut { 
-   
-font-size: 20px;
-text-decoration: line-through;
+.productname {
+  margin: 0px;
+  padding: 0px;
+  height: box-height;
+  width: full-width;
+  text-align: left;
+  font-weight: bold;
 }
-#final-price{
-font-size: 30px;
-text-align: center; 
-color: rgb(12, 229, 12);
-border-radius: 2px;
+.productdescription {
+  padding: none;
+  height: box-height;
+  width: full-width;
+  text-align: left;
+  font-size: 10px;
 }
-#add-to-cart{
-background-color: rgb(9, 77, 215);
-color: white;
-text-align: center;
-width: 600px;
-height: 50px;
-display: block;
+.inner {
+  margin: 2px;
+  padding: auto;
+  background-color: black;
+  height: box-height;
+  width: full-width;
+  text-align: center;
+}
 
+.container {
+  margin: 3px;
+  padding: 10px;
+  background-color: white;
+  border: 1px solid rgb(247, 248, 251);
+  height: box-height;
+  width: 290px;
 }
-#product-container{
-    border: 2px solid rgb(234, 231, 231);
-    height: 450px;
-    width: 600px;
-    align-items: center;
-    margin: 50px auto;
+.product {
+  margin: 0px;
+  padding: 0px;
+  background-color: white;
+  height: box-height;
+  width: full-width;
+}.discount {
+  font-size: 12px;
+  color: green;
 }
-#product-image{
-    align-items: center;
-    border: 4px solid rgb(237, 219, 219);
-    /* border: 2px solid rgb(234, 231, 231); */
-    height: 270px;
-    width: 270px;
-    margin: auto;
-    background-color: rgb(245, 233, 233);
-
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
+.original-price {
+  text-align: left;
+  font-size: 12px;
+  color: rgb(111, 108, 108);
+  text-decoration: line-through;
+}.product_price {
+  text-align: left;
+}
+.purchase {
+  background-color: blue;
+  height: box-height;
+  width: full-width;
+  text-align: center;
+  color: white;
+}
+/* EXPERIMENT-7 */
+.navbar {
+  background-color: rgb(189, 190, 192);
+  height: box-height;
+  width: full-width;
+  text-align: center;
+  margin: 0px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+.menu1 {
+  background-color: rgb(170, 222, 242);
+  padding-left: 4px;
+  padding-right: 4px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  margin: 2px;
+}
+.menu2 {
+  background-color: rgb(108, 246, 133);
+  padding-left: 4px;
+  padding-right: 4px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  margin: 2px;
 }
